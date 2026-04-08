@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:farmland" },
+    { "item": "minecraft:iron_nugget" }
+  ],
+  "result": {
+    "id": "sturdy-farmland:reinforced_farmland",
+    "count": 1
+  }
+}

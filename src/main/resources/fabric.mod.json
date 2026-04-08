@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sturdy-farmland",
+  "version": "1.0.0",
+  "name": "Sturdy Farmland",
+  "description": "Farmland can no longer be trampled. Also adds Reinforced Farmland that is blast-resistant.",
+  "authors": ["ali77sina"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/sturdy-farmland/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.sturdyfarmland.SturdyFarmland"]
+  },
+  "mixins": ["sturdy-farmland.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

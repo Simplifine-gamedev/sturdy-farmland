@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.orca.sturdyfarmland.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FarmBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

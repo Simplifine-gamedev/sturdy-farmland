@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "moisture=0": { "model": "sturdy-farmland:block/reinforced_farmland" },
+    "moisture=1": { "model": "sturdy-farmland:block/reinforced_farmland_moist" },
+    "moisture=2": { "model": "sturdy-farmland:block/reinforced_farmland_moist" },
+    "moisture=3": { "model": "sturdy-farmland:block/reinforced_farmland_moist" },
+    "moisture=4": { "model": "sturdy-farmland:block/reinforced_farmland_moist" },
+    "moisture=5": { "model": "sturdy-farmland:block/reinforced_farmland_moist" },
+    "moisture=6": { "model": "sturdy-farmland:block/reinforced_farmland_moist" },
+    "moisture=7": { "model": "sturdy-farmland:block/reinforced_farmland_moist" }
+  }
+}
